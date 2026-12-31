@@ -1,0 +1,17 @@
+name: Idée
+description: Proposer un ajout ou un changement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Le problème
+      description: Ce qui gêne aujourd'hui, et qui cela gêne.
+    validations:
+      required: true
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Ta proposition
+    validations:
+      required: true

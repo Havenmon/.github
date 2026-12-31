@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question ou aide pour jouer
+    url: https://discord.gg/havenmon
+    about: Le Discord répond aux joueurs.
+  - name: Faille de sécurité
+    url: https://github.com/Havenmon/.github/blob/main/SECURITY.md
+    about: En privé, jamais dans une issue.
